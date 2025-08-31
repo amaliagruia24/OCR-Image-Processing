@@ -1,0 +1,20 @@
+{
+  "processing_date": "2025-08-27T14:27:10.015175",
+  "total_receipts": 1,
+  "successful": 1,
+  "failed": 0,
+  "total_amount": 74.8,
+  "results": [
+    {
+      "original_image": "receipt-15.png",
+      "processed_image": "output\\receipt-15_processed.png",
+      "ocr_text_file": "output\\receipt-15_text.txt",
+      "merchant": "Calzedonia",
+      "merchant_confidence": 0.9,
+      "amount": 74.8,
+      "currency": "USD",
+      "amount_text": "CARD 74,80",
+      "ocr_text_preview": "eur?\nCALZISDONIA\nFUTURA LENJERIE. 2010 SRL\n\nMUNICIPIUL BUCURESTI. SECTOR 6\nB-DUL PAUL TEODORESCU NR.4, UNIT. A11@B\nDFNUMIRE COMERCIALA CALZEDONIA\nCENTRUL COMERCIAL AFI COTROCEN!\nC.F. RO27238001\n\nOP. 9..."
+    }
+  ]
+}

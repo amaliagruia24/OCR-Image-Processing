@@ -1,0 +1,23 @@
+{
+  "otsu": {
+    "method": "Otsu Thresholding",
+    "output_path": "./comparison\\receipt-3_otsu.png",
+    "text_length": 1076,
+    "avg_confidence": 82.58988764044943,
+    "text_preview": "BATH 8 BODY WoRKs AFI\n\nCOTROCENI B DU\n\n\u201c~DUL G-RAL\nPAUL TEQD\n\nBUCUREST | ORESCU NR. 4\n\n061344, sec\nROMANIA TEL - +407212 1921 5\n\nALSHAYA ROMANTA S.R.L.\n\n-DUL PAUL TEODORESCU\u2019\nCENTR .COM AFI COTROCENT\n..."
+  },
+  "adaptive": {
+    "method": "Adaptive Thresholding",
+    "output_path": "./comparison\\receipt-3_adaptive.png",
+    "text_length": 1363,
+    "avg_confidence": 29.169096209912535,
+    "text_preview": "Abe ew\nBore Cs\nome\n\npena:\n\note ay \u201c4\nSP\nsh\n\nnaka!\n4\n\nae aes?\n\na anne\n\nEBUC EL es\n\np BR Eg Nr\ne\n\ncos\n\naa\n\neee,\n\n5 Bang hy SE * \u00e9 : oe\n\nREC\neee Cg\n(ese\n\nte ke\nre ON\n\nOo a tina Soe Ae FE te\n\nof ie at a\na..."
+  },
+  "sauvola": {
+    "method": "Sauvola Thresholding",
+    "output_path": "./comparison\\receipt-3_sauvola.png",
+    "text_length": 1183,
+    "avg_confidence": 71.86633663366337,
+    "text_preview": "BATH & Boby 0\n\npOTROCENT B-DUL G-pat\neuctee TEODOREScy NR. 4\n\nURESTI 061344, SECTOR 6\nROMANIA TEL :+40721219215\n\nALSHAYA ROMANTA S.R.L\n\n-DUL_PAUL TEODORESCU:\nCENTR CON AFT COTROCEH, Yr\nSECTORE MET ATE..."
+  }
+}

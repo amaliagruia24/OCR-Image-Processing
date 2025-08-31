@@ -1,0 +1,85 @@
+{
+  "timestamp": "2025-08-25T13:32:13.327727",
+  "input_folder": "./receipts",
+  "output_folder": "./processed",
+  "total_images": 15,
+  "successful": 15,
+  "failed": 0,
+  "results": [
+    {
+      "filename": "receipt-1.png",
+      "processed_path": "./processed\\receipt-1_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-10.png",
+      "processed_path": "./processed\\receipt-10_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-11.png",
+      "processed_path": "./processed\\receipt-11_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-12.png",
+      "processed_path": "./processed\\receipt-12_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-13.png",
+      "processed_path": "./processed\\receipt-13_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-14.png",
+      "processed_path": "./processed\\receipt-14_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-15.png",
+      "processed_path": "./processed\\receipt-15_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-2.png",
+      "processed_path": "./processed\\receipt-2_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-3.png",
+      "processed_path": "./processed\\receipt-3_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-4.png",
+      "processed_path": "./processed\\receipt-4_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-5.png",
+      "processed_path": "./processed\\receipt-5_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-6.png",
+      "processed_path": "./processed\\receipt-6_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-7.png",
+      "processed_path": "./processed\\receipt-7_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-8.png",
+      "processed_path": "./processed\\receipt-8_processed.png",
+      "status": "success"
+    },
+    {
+      "filename": "receipt-9.png",
+      "processed_path": "./processed\\receipt-9_processed.png",
+      "status": "success"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "timestamp": "2025-08-25T13:31:42.875731",
+  "input_folder": "./receipts",
+  "output_folder": "processed_receipts",
+  "total_images": 15,
+  "successful": 15,
+  "failed": 0,
+  "results": [
+    {
+      "filename": "receipt-1.png",
+      "processed_path": "processed_receipts\\receipt-1_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-1_text.txt",
+      "text_preview": "co EN, PAA.\n\nBUCURESTI SECT .6,00-35\"-\n\n\u00b0 UNIT \u00a3141-\u00a3137 ,COTROCENT MALL\nCOD FISCA\n\nL: 013434907 |\n| WUMAR BON FISCAL: 129\nNUMAR POS: 3\n549892- HONEY INFUSE 1p 0\nsane, 1 OT LIAN \"\nae 0\n155,00 XI Bue 1..."
+    },
+    {
+      "filename": "receipt-10.png",
+      "processed_path": "processed_receipts\\receipt-10_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-10_text.txt",
+      "text_preview": "LIN\n\nay NDITEX ROMANTA SRL\n\nAL PAUL TEODORESCU 4\nPUNTT AR A1039-107,PARTER SI\nUNIT .E107 ET.1,CENT.COM.\nAFI COTROCENI ,BUCURESTI\nSECTOR 6,MUN .BUCURESTI\nCUI: RO22304337\n\nBON VANZARE\n1 BUC x 199,90 LEI..."
+    },
+    {
+      "filename": "receipt-11.png",
+      "processed_path": "processed_receipts\\receipt-11_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-11_text.txt",
+      "text_preview": "Blin CONCEPTS PLK ROMANIA SRL\nUNET pa -PAU. TEODORESCU,NR.4\ncape A NR.D116, SITUATA IN\nUL CENIRULUI COMERCIAL\nAFI  OTROCENI\nSECTOR 3, BUCURESTI\nCUI: F044848887\n\n=e\n~~\n\u2014 = os\n\u2014 = ce me ow oe \u2014w\n-\u2014\u2014_ = ..."
+    },
+    {
+      "filename": "receipt-12.png",
+      "processed_path": "processed_receipts\\receipt-12_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-12_text.txt",
+      "text_preview": "\\\n\nTEZENS\n\nFUTURA LENUERIE 2040 SR\n\nMUNICIPIUL BUCURESTI, SECTOR 6\nB-DUL PAUL TEODORESCU NR.4\nUNIT.A11@A DENUMIRE COMERCIALA TEZENIS\nCENTRUL COMERCIAL AFI COTROCENI\nC.F. RO27230001\nOP. 99\n\nCASIER: @2 ..."
+    },
+    {
+      "filename": "receipt-13.png",
+      "processed_path": "processed_receipts\\receipt-13_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-13_text.txt",
+      "text_preview": "i\nLOREAL ROMANIA $.R.L.\nPAUL TEQDORESCU.\nRe 4a PARTER \u00bb C110\nCENT. COM. AFI COTROCENT\nBUCURESTI, SECTOR 6\nCUT : ROS638038\n\n\u2014~ = ow eo uw an\nae oe en Oa oe ae a Oe ee\noo -\n\nW 16/12/2024 21:12 0498\nCLO1..."
+    },
+    {
+      "filename": "receipt-14.png",
+      "processed_path": "processed_receipts\\receipt-14_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-14_text.txt",
+      "text_preview": "i MEL] MELO FASHION SRL\n| BLO. VASILE MILEA. NR.4, UNIT.C116\nSECTOR 6. MUNICIPIUL BUCUREST|\nCONPL. COM. AFI PALACE COTROCENI\n\nCIF: RO29769909\n6426543367983 PUNGA CADOU PI7. 2 i (ttt\n1 BUC X 7.99 7.99 ..."
+    },
+    {
+      "filename": "receipt-15.png",
+      "processed_path": "processed_receipts\\receipt-15_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-15_text.txt",
+      "text_preview": "eur?\nCALZISDONIA\nFUTURA LENJERIE. 2010 SRL\n\nMUNICIPIUL BUCURESTI. SECTOR 6\nB-DUL PAUL TEODORESCU NR.4, UNIT. A11@B\nDFNUMIRE COMERCIALA CALZEDONIA\nCENTRUL COMERCIAL AFI COTROCEN!\nC.F. RO27238001\n\nOP. 9..."
+    },
+    {
+      "filename": "receipt-2.png",
+      "processed_path": "processed_receipts\\receipt-2_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-2_text.txt",
+      "text_preview": "AUC A\nMUN\u2019. HAN R NIA S\nBO, GeyRESTI BUCURESTI, SeCTORUL 6\nCTE AL PAUL TEODORESCU, NR.4 34051\n0313 31.scor3 ROV2\ncOCORICO TR igg\u2122\nCOCORICO PULPE PUT a 2.\n.16KG X 15.99 18.55 B\nORBIT SPEARMINT 146 4.04..."
+    },
+    {
+      "filename": "receipt-3.png",
+      "processed_path": "processed_receipts\\receipt-3_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-3_text.txt",
+      "text_preview": "BATH 8 BODY WoRKs AFI\n\nCOTROCENI B DU\n\n\u201c~DUL G-RAL\nPAUL TEQD\n\nBUCUREST | ORESCU NR. 4\n\n061344, sec\nROMANIA TEL - +407212 1921 5\n\nALSHAYA ROMANTA S.R.L.\n\n-DUL PAUL TEODORESCU\u2019\nCENTR .COM AFI COTROCENT\n..."
+    },
+    {
+      "filename": "receipt-4.png",
+      "processed_path": "processed_receipts\\receipt-4_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-4_text.txt",
+      "text_preview": "Sisay\n\nLPP ROMANIA FASHION SRL\nBD. 1ULIU MANIU NR. 558-560 S! 560B\nC.C. MILITARI SHOPPING CENTER, SP. S26A\nNAGAZIN SINSAY, SECTOR 6, BUCUREST|\nCIF: RO22418650\n\n~~ mw\n\nG1 13-XXX-ONE PUNGA DE 1 Bur x 1...."
+    },
+    {
+      "filename": "receipt-5.png",
+      "processed_path": "processed_receipts\\receipt-5_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-5_text.txt",
+      "text_preview": "INDITEX\nNTA S_RLL.\n\nBDUL .GRAL .PAYL TEODORESCU 4,\nUNIT .NR.A109-107 \u00bbPARTER SI\nUNIT .\u00a3107 \u00bbET .1,CENT .COM AFI\nCOTROCENT \u00bbSECTOR G BUCURESTI\nCUI: RO22304337\n\n84 14/12/2024 15:57 0156\nmM: 9 8008 31577..."
+    },
+    {
+      "filename": "receipt-6.png",
+      "processed_path": "processed_receipts\\receipt-6_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-6_text.txt",
+      "text_preview": "gal S.C, SEPHORA COSMETICS ROMANIA S.A.\nGALATI, B-DUL. GEORGE COSBUC, NR. 251, SP. P45\n| GALATI SHOPPING CITY\n\nCOD FISCAL: RO 13434907\n\n_ NUMAR BON FISCAL: 49\nNUMAR POS: 4\n\nCARD FIDELITATE\n651281- MAG..."
+    },
+    {
+      "filename": "receipt-7.png",
+      "processed_path": "processed_receipts\\receipt-7_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-7_text.txt",
+      "text_preview": "PULLG@BEAR\nINDITEX\nROMANTA 5.R.L.\n\nB-DUL GENERAL PAUL TEODORESCU\nNR.4,UNITATEA NR.C106,PARTER\nSI C106\" MEZANIN ,CENT .COH.\nAFI COTROCENT,\n\nSECTOR 6 ,BUCURESTI\nCULT: RO2ZZ304337\n\nUW 16/12/2024 21:18 01..."
+    },
+    {
+      "filename": "receipt-8.png",
+      "processed_path": "processed_receipts\\receipt-8_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-8_text.txt",
+      "text_preview": "BATH & BODY WOR\n\nCOTROCENI B-DUL G-RAL\n\nPAUL TEODORESCU NR. 4\nBUCURESTI 061344,SECTOR 6\nROMANIA TEL :+40721219215\n\nALSHAYA ROMANIA \u00a7.R.L.\n\n-DUL PAUL TEQDORESCU ,NR .4\nCENTR .COM.AFI COTROCENI\nUNITATEA..."
+    },
+    {
+      "filename": "receipt-9.png",
+      "processed_path": "processed_receipts\\receipt-9_processed.png",
+      "status": "success",
+      "text_path": "processed_receipts\\receipt-9_text.txt",
+      "text_preview": "OYSHO\n\nINDITEX\nROMANTA S.R.L.\n\nBDUL .GRAL .PAUL TEODORESCU 4,\nUNIT.NR. B 145, CENT .COM.AFI\nCOTROCENI, SECTOR 6\n\nBUCURESTI\nCUI: RO2Z2304337\nMI 18/12/2024 20:58 0208\nCH: 12602 162185 01 TRANZ: 212359\n3..."
+    }
+  ]
+}
